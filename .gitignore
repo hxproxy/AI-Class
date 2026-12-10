@@ -1,5 +1,6 @@
 .venv/
 .vscode/
 desktop.ini
-Semester1/Unit3/Countries/api_key.txt
-Semester1/Unit3/Food/api_key.txt
+Thumbs.db
+.DS_Store
+.env

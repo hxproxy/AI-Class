@@ -1,0 +1,5 @@
+python-dotenv
+requests
+seaborn
+pandas
+scipy
